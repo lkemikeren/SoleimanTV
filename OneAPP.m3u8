@@ -1,6 +1,6 @@
 #EXTM3U
-#EXTINF:0, 00A GEM SERIES
-https://ca-rt.onetv.app/gemseriesplus/index-0.m3u8?token=onetv202|Referer=https://webapp.onetv.app/|origin=https://webapp.onetv.app
+#EXTINF:0, 00A GEM CHANNEL
+https://ca-rt.onetv.app/gem24b/index-0.m3u8?token=onetv202|Referer=https://onetv202.app
 
 #EXTINF:0, tvg-id="NatureTime.es@SD" tvg-logo="https://i.imgur.com/72JmyjM.png",00 NatureTime (1080p)
 https://amg00090-blueantllc-lovenature-au-samsungau-wggcn.amagi.tv/playlist/amg00090-blueantllc-lovenature-au-samsungau/playlist.m3u8
