@@ -499,6 +499,79 @@ https://ncdn.telewebion.ir/zagros/live/playlist.m3u8
 
 
 
+
+
+
+
+
+
+#EXTINF:0, ZZ GEM NATURE
+https://stream-live.gemonline.tv/live/gemnature/index.m3u8
+#EXTINF:0, ZZ GEM Series
+https://stream-live.gemonline.tv/live/gemseries/index.m3u8
+#EXTINF:0, ZZ GEM Series Test
+https://gm.onetv.app/live/gemseries/index.m3u8|Reeferer=https://onetv202.app/
+
+#EXTINF:0, ZZ GEM Bollywood
+https://stream-live.gemonline.tv/live/gembollywood/index.m3u8
+#EXTINF:0, ZZ GEM TV
+https://stream-live.gemonline.tv/live/gemtv/index.m3u8
+#EXTINF:0, ZZ GEM River
+https://stream-live.gemonline.tv/live/gemrive/index.m3u8
+#EXTINF:0, ZZ GEM Classic
+https://stream-live.gemonline.tv/live/gemclassic/index.m3u8
+#EXTINF:0, ZZ GEM Rubix
+https://stream-live.gemonline.tv/live/gemrubix/index.m3u8
+#EXTINF:0, ZZ GEM Drama
+https://stream-live.gemonline.tv/live/gemdrama/index.m3u8
+#EXTINF:0, ZZ GEM Junior
+https://stream-live.gemonline.tv/live/gemjunior/index.m3u8
+#EXTINF:0, ZZ GEM Entertainment
+https://stream-live.gemonline.tv/live/gementertainment/index.m3u8
+#EXTINF:0, ZZ GEM FOOD
+https://stream-live.gemonline.tv/live/gemfood/index.m3u8
+#EXTINF:0, ZZ GEM Film
+https://stream-live.gemonline.tv/live/gemfilm/index.m3u8
+#EXTINF:0, ZZ GEM Life
+https://stream-live.gemonline.tv/live/gemlife/index.m3u8
+#EXTINF:0, ZZ GEM Kids
+https://stream-live.gemonline.tv/live/gemkids/index.m3u8
+#EXTINF:0, ZZ GEM Onyx
+https://stream-live.gemonline.tv/live/gemonyx/index.m3u8
+#EXTINF:0, ZZ GEM Comedy
+https://stream-live.gemonline.tv/live/gemcomedy/index.m3u8
+#EXTINF:0, ZZ GEM Mifa Plus
+https://stream-live.gemonline.tv/live/gemmifaplus/index.m3u8
+#EXTINF:0, ZZ GEM Mifa
+https://stream-live.gemonline.tv/live/gemmifa/index.m3u8
+#EXTINF:0, ZZ GEM Sport
+https://stream-live.gemonline.tv/live/gemsport/index.m3u8
+#EXTINF:0, ZZ GEM Documentary
+https://stream-live.gemonline.tv/live/gemdocumentary/index.m3u8
+#EXTINF:0, ZZ Iranian Films
+#https://ifilmhls.wns.live/hls/stream.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiAxOjE3OjA4IEFNJmhhc2hfdmFsdWU9NDYwMkxHYmx6Vk5iS0M4eEpLSTdxZz09JnZhbGlkbWludXRlcz0zMA==|Referer=https://www.aparatchii.com/
+#EXTINF:0, ZZ GEM 24B
+https://stream-live.gemonline.tv/live/gem24b/index.m3u8
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 #EXTINF:0, tvg-id="7thHeaven.se@DK" tvg-logo="https://images.pluto.tv/channels/6728c9c85534bb0008b320a4/colorLogoPNG.png" group-title="DanskTV",7th Heaven
 https://jmp2.uk/plu-6728c9c85534bb0008b320a4.m3u8
 
@@ -966,48 +1039,5 @@ https://jmp2.uk/plu-62b9b63d3bbe9000073c0a2d.m3u8
 
 
 
-#EXTINF:0, ZZ GEM NATURE 2
-https://stream-live.gemonline.tv/live/gemnature/index.m3u8
-#EXTINF:0, ZZ GEM Series
-https://stream-live.gemonline.tv/live/gemseries/index.m3u8
-#EXTINF:0, ZZ GEM Bollywood
-https://stream-live.gemonline.tv/live/gembollywood/index.m3u8
-#EXTINF:0, ZZ GEM TV
-https://stream-live.gemonline.tv/live/gemtv/index.m3u8
-#EXTINF:0, ZZ GEM River
-https://stream-live.gemonline.tv/live/gemrive/index.m3u8
-#EXTINF:0, ZZ GEM Classic
-https://stream-live.gemonline.tv/live/gemclassic/index.m3u8
-#EXTINF:0, ZZ GEM Rubix
-https://stream-live.gemonline.tv/live/gemrubix/index.m3u8
-#EXTINF:0, ZZ GEM Drama
-https://stream-live.gemonline.tv/live/gemdrama/index.m3u8
-#EXTINF:0, ZZ GEM Junior
-https://stream-live.gemonline.tv/live/gemjunior/index.m3u8
-#EXTINF:0, ZZ GEM Entertainment
-https://stream-live.gemonline.tv/live/gementertainment/index.m3u8
-#EXTINF:0, ZZ GEM FOOD
-https://stream-live.gemonline.tv/live/gemfood/index.m3u8
-#EXTINF:0, ZZ GEM Film
-https://stream-live.gemonline.tv/live/gemfilm/index.m3u8
-#EXTINF:0, ZZ GEM Life
-https://stream-live.gemonline.tv/live/gemlife/index.m3u8
-#EXTINF:0, ZZ GEM Kids
-https://stream-live.gemonline.tv/live/gemkids/index.m3u8
-#EXTINF:0, ZZ GEM Onyx
-https://stream-live.gemonline.tv/live/gemonyx/index.m3u8
-#EXTINF:0, ZZ GEM Comedy
-https://stream-live.gemonline.tv/live/gemcomedy/index.m3u8
-#EXTINF:0, ZZ GEM Mifa Plus
-https://stream-live.gemonline.tv/live/gemmifaplus/index.m3u8
-#EXTINF:0, ZZ GEM Mifa
-https://stream-live.gemonline.tv/live/gemmifa/index.m3u8
-#EXTINF:0, ZZ GEM Sport
-https://stream-live.gemonline.tv/live/gemsport/index.m3u8
-#EXTINF:0, ZZ GEM Documentary
-https://stream-live.gemonline.tv/live/gemdocumentary/index.m3u8
-#EXTINF:0, ZZ Iranian Films
-#https://ifilmhls.wns.live/hls/stream.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiAxOjE3OjA4IEFNJmhhc2hfdmFsdWU9NDYwMkxHYmx6Vk5iS0M4eEpLSTdxZz09JnZhbGlkbWludXRlcz0zMA==|Referer=https://www.aparatchii.com/
-#EXTINF:0, ZZ GEM 24B
-https://stream-live.gemonline.tv/live/gem24b/index.m3u8
+
 
